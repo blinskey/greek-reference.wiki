@@ -8,3 +8,4 @@
 - [ ] Consider improvements to text storage, parsing, and display code.
 - [ ] Add headers to Overview of Greek Syntax list view.
 - [ ] Add features requested by users.
+- [ ] New app icon.

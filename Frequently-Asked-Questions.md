@@ -18,7 +18,7 @@ If Android gives you the option to submit a crash report, please do so. You can 
 
 **I'd like to suggest a new feature or improvement to the app.**
 
-Feel free to open an issue or send an email to greekreference@benlinskey.com. You can also check the Issues page for a list of features and bugfixes currently on our to-do list.
+If you encounter a bug, please open an issue or send an email to greekreference@benlinskey.com. I am not accepting new feature requests at this time; I'd encourage anyone interested in continuing active development of the app to create their own fork.
 
 **Can you make a Latin version of the app?**
 

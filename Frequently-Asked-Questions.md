@@ -22,4 +22,4 @@ If you encounter a bug, please open an issue or send an email to greekreference@
 
 **Can you make a Latin version of the app?**
 
-Several users have requested a Latin version. While I'm not planning to make such an app myself, I'd be happy to help anyone who wants to do so. Feel free to fork the project and to get in touch with me if you'd like to discuss the app's design.
+Several users have requested a Latin version. While I'm not planning to make such an app myself, anyone is welcome to use this project as the basis for a new app, in accordance with the terms of its license.
